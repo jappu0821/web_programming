@@ -1,0 +1,12 @@
+①logicool
+https://www.logicool.co.jp/ja-jp
+webサイトの概要:マウスやキーボードの製品紹介と販売
+webデザインの考察:ボタンを押したらその商品が売っているサイトに飛ぶ
+➁chatgpt
+https://chatgpt.com/?utm_source=microsoft&utm_medium=paid_search&utm_campaign=MSFT_C_SEM_BBR_Core_CHT_BAU_ACQ_PER_MIX_ALL_APAC_JP_JA_110625&c_id=570612908&c_agid=1172081385498000&c_crid=&c_kwid=kwd-73255528805423:loc-96&c_ims=&c_pms=140264&c_nw=o&c_dvc=c&msclkid=e441b2f9d0f313fe6c10db11b386ae9d
+webサイトの概要:人からの質問に答える
+webデザインの考察:なんでも答えてくれる
+③トヨタ自動車
+https://toyota.jp/
+webサイトの概要:自動車の説明
+webデザインの考察:見やすいボタン配置
